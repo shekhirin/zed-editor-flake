@@ -98,7 +98,7 @@ assert withGLES -> stdenv.hostPlatform.isLinux; let
 in
   rustPlatform.buildRustPackage (finalAttrs: {
     pname = "zed-editor";
-    version = "1.29.1-pre";
+    version = "1.30.1-pre";
 
     outputs =
       ["out"]
@@ -110,7 +110,7 @@ in
       owner = "zed-industries";
       repo = "zed";
       tag = "v${finalAttrs.version}";
-      hash = "sha256-fpqgN7ve4JKOVECCZL33ovPuD/wsYyaEoi3U5RZbXM4=";
+      hash = "sha256-yA3V0A4e8c2M2LOyRZ9E3qqVMNV1uisFYbQMseFwvag=";
     };
 
     patches = [
@@ -129,7 +129,7 @@ in
       '';
 
     useFetchCargoVendor = true;
-    cargoHash = "sha256-6nqsXKe4L8mTW88+RgkoACTXPHRrHhzkTDjSr2s5CZk=";
+    cargoHash = "sha256-hzovEQ3ZcDueVsuOe50Qb1eRN5K8pstKGSTBg3Ltamo=";
 
     nativeBuildInputs =
       [

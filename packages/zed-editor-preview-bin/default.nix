@@ -18,7 +18,7 @@
   testers,
   lib,
 }: let
-  version = "1.29.1-pre";
+  version = "1.30.1-pre";
 
   # Map from Nix system → { url, sha256, type }
   assets = {
@@ -26,28 +26,28 @@
       url =
         "https://github.com/zed-industries/zed/releases/download/"
         + "v${version}/zed-linux-x86_64.tar.gz";
-      sha256 = "sha256-qAb0Bp6eecaCsBXpHZev1LUCyP+Pxu2NG53zUqJIizU=";
+      sha256 = "sha256-U+ZkRO+GNPgVULk3F8RQX7grWznBbO3xGcLhPMbCQZQ=";
       type = "tar.gz";
     };
     "aarch64-linux" = {
       url =
         "https://github.com/zed-industries/zed/releases/download/"
         + "v${version}/zed-linux-aarch64.tar.gz";
-      sha256 = "sha256-Kz0Zm7ZuJSW6Bz/y1Xk1Pbzk8+Sl8tbpHrg7MHQ7ke8=";
+      sha256 = "sha256-q0AKrkTQ5hxDj5SNIH91Wcgr4H6T2zitRT3W3hxkvCA=";
       type = "tar.gz";
     };
     "x86_64-darwin" = {
       url =
         "https://github.com/zed-industries/zed/releases/download/"
         + "v${version}/Zed-x86_64.dmg";
-      sha256 = "sha256-NekQ2BcYKlWEotjLF+J+r0NR1oCsgw5X2BoekQuzkSw=";
+      sha256 = "sha256-ABTcdr6aQL+aD9DuE/7x3rCQ46tIypw2qbwEsgLc6mo=";
       type = "dmg";
     };
     "aarch64-darwin" = {
       url =
         "https://github.com/zed-industries/zed/releases/download/"
         + "v${version}/Zed-aarch64.dmg";
-      sha256 = "sha256-C9jj8ACnrmKUPmvScy64p9bd0FGfp5t5LT9MH+ylTHo=";
+      sha256 = "sha256-nmqJ22LHyVdVSqUDhd1I0HkveZE5kKBh5eTapWCUXE4=";
       type = "dmg";
     };
   };
